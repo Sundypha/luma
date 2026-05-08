@@ -25,7 +25,7 @@ dependencies:
 dev_dependencies:
   async: ^2.13.0
   build_runner: ^2.4.15
-  drift_dev: ^2.28.0
+  drift_dev: ^2.33.0
   flutter_lints: ^6.0.0
   flutter_test:
     sdk: flutter
